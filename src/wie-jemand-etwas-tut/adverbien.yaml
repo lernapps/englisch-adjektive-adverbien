@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: more brauchst du, wenn du etwas steigerst. Hier geht es um das Wort für „wie“.
         explanation: Das Wort für „wie“ endet meistens auf -ly.
-        links:
-          - title: Lernlandkarte Englisch · Adverbien der Art und Weise
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-art-und-weise/
       - type: text
         text: "**Das kannst du danach:** Du sagst auf Englisch, wie jemand etwas tut, und kennst die Wörter, die anders sind."
   - type: section
@@ -152,9 +149,6 @@ blocks:
             right: well
         explanation: Meist kommt -ly an das Wort, bei easy wird aus y ein i. late und hard bleiben gleich, good wird well.
         hint: Prüfe zuerst die Sonderfälle late, hard und good. Sie haben kein -ly.
-        links:
-          - title: Lernlandkarte Englisch · Adverbien der Art und Weise
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-art-und-weise/
       - type: language-task
         id: adverbien-bilden
         languages: { source: de, target: en }

@@ -28,9 +28,6 @@ blocks:
             correct: false
             info: Zeitangaben stehen nach den Ortsangaben.
         explanation: Subjekt, Verb, Objekt, dann Ort, dann Zeit.
-        links:
-          - title: Lernlandkarte Englisch · Wortstellung
-            url: https://lernapps.net/apps/map/englisch/c/wortstellung/
   - type: section
     id: lesen
     title: Sophies Blog über die Radiosendung
@@ -73,9 +70,6 @@ blocks:
         text: "Peter sprach leise in das Mikrofon. Stimmt das?"
         answer: false
         explanation: Peter sprach deutlich, nicht leise. Das steht in Zeile 3.
-        links:
-          - title: Lernlandkarte Englisch · Stellung der Adverbien
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-stellung/
       - type: single-choice
         id: adverbien-stellung-belegen
         text: Welche Zeile zeigt, dass Mr Hill unbemerkt in das Studio kam?
@@ -90,9 +84,6 @@ blocks:
             correct: false
             info: Diese Zeile handelt von Amir und dem Mikrofon.
         explanation: Leise hereingekommen ist Mr Hill in Zeile 4.
-        links:
-          - title: Lernlandkarte Englisch · Stellung der Adverbien
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-stellung/
   - type: section
     id: neu
     title: Schau in den Text
@@ -158,9 +149,6 @@ blocks:
             correct: false
             info: So würde man es im Deutschen sagen. Im englischen Aussagesatz bleibt das Subjekt vorn.
         explanation: Vor dem Verb oder hinter dem Objekt, nie dazwischen.
-        links:
-          - title: Lernlandkarte Englisch · Stellung der Adverbien
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-stellung/
       - type: language-task
         id: adverbien-stellung-bilden
         languages: { source: de, target: en }

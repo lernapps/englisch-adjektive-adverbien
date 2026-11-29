@@ -22,9 +22,6 @@ blocks:
             correct: false
             info: Ein einzelnes Adjektiv hinter the geht bei Dingen nicht, es braucht one.
         explanation: Bei Dingen ersetzt one das Nomen.
-        links:
-          - title: Lernlandkarte Englisch · Stützwort one
-            url: https://lernapps.net/apps/map/englisch/c/stuetzwort-one/
   - type: section
     id: lesen
     title: Ein Artikel der Schulzeitung
@@ -74,9 +71,6 @@ blocks:
         text: "Der Basar hat mehr als 900 Pfund eingenommen. Stimmt das?"
         answer: false
         explanation: Der Basar hat 850 Pfund eingenommen, nicht mehr als 900. Das steht in Zeile 2.
-        links:
-          - title: Lernlandkarte Englisch · Substantivierte Adjektive
-            url: https://lernapps.net/apps/map/englisch/c/substantivierte-adjektive/
       - type: single-choice
         id: substantivierte-adjektive-belegen
         text: Welche Zeile zeigt, dass Kinder der Schule den älteren Menschen etwas bringen wollen?
@@ -91,9 +85,6 @@ blocks:
             correct: false
             info: Diese Zeile sagt, dass viele ältere Menschen allein leben.
         explanation: Den Älteren bringen die Schüler laut Zeile 6 Kuchen.
-        links:
-          - title: Lernlandkarte Englisch · Substantivierte Adjektive
-            url: https://lernapps.net/apps/map/englisch/c/substantivierte-adjektive/
   - type: section
     id: neu
     title: Schau in den Text

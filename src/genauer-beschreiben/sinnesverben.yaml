@@ -28,9 +28,6 @@ blocks:
             correct: false
             info: great beschreibt die Suppe. Dafür braucht es den blauen Anhänger.
         explanation: Nach be steht der blaue Anhänger.
-        links:
-          - title: Lernlandkarte Englisch · Adjektiv oder Adverb
-            url: https://lernapps.net/apps/map/englisch/c/adjektiv-oder-adverb/
   - type: section
     id: lesen
     title: Der Chat des Kochclubs
@@ -101,9 +98,6 @@ blocks:
         text: "Ellies erste Suppe sah völlig normal rot aus. Stimmt das?"
         answer: false
         explanation: Ellies erster Versuch sah seltsam aus, die Suppe war fast orange. Das steht in Zeile 4.
-        links:
-          - title: Lernlandkarte Englisch · Adjektive nach Sinnesverben
-            url: https://lernapps.net/apps/map/englisch/c/adjektive-nach-sinnesverben/
       - type: single-choice
         id: sinnesverben-belegen
         text: Welche Zeile zeigt, dass Sophie vor dem Kochclub nervös ist?
@@ -118,9 +112,6 @@ blocks:
             correct: false
             info: Diese Zeile zeigt, dass es Sophie nach dem Chat besser geht, nicht dass sie aufgeregt ist.
         explanation: Nervös ist Sophie in Zeile 10, in Zeile 13 geht es ihr besser.
-        links:
-          - title: Lernlandkarte Englisch · Adjektive nach Sinnesverben
-            url: https://lernapps.net/apps/map/englisch/c/adjektive-nach-sinnesverben/
   - type: section
     id: neu
     title: Schau in den Text
@@ -202,9 +193,6 @@ blocks:
             correct: false
             info: Auch tired sagt, wie Amir ist, nicht was er tut.
         explanation: Wer an etwas riecht, tut etwas. Dann hängt der orangefarbene Anhänger am Verb.
-        links:
-          - title: Lernlandkarte Englisch · Adjektive nach Sinnesverben
-            url: https://lernapps.net/apps/map/englisch/c/adjektive-nach-sinnesverben/
       - type: language-task
         id: sinnesverben-bilden
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: tallest heißt „am größten“. Sophie vergleicht nicht mit allen, sondern sagt nur „größer“.
         explanation: Wenn etwas „mehr“ davon hat, hängst du bei kurzen Wörtern -er an.
-        links:
-          - title: Lernlandkarte Englisch · Steigerung der Adjektive
-            url: https://lernapps.net/apps/map/englisch/c/adjektive-steigern/
       - type: text
         text: "**Das kannst du danach:** Du steigerst Adjektive richtig und weißt, wann -er und -est und wann more und most dran sind."
   - type: section
@@ -122,9 +119,6 @@ blocks:
             right: worse
         explanation: Kurze Wörter bekommen -er. Bei hot kommt das t doppelt, aus funny wird funnier. Bei beautiful steht more davor, und bad hat die eigene Form worse.
         hint: Zähle die Silben. Danach prüfe, ob der letzte Buchstabe doppelt wird oder aus y ein i wird.
-        links:
-          - title: Lernlandkarte Englisch · Steigerung der Adjektive
-            url: https://lernapps.net/apps/map/englisch/c/adjektive-steigern/
       - type: language-task
         id: adjektive-steigern-hoechst
         languages: { source: de, target: en }
