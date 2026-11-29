@@ -28,9 +28,6 @@ blocks:
             correct: false
             info: Vor einem Nomen steht der blaue Adjektiv-Anhänger.
         explanation: Das Adverb sagt, wie jemand etwas tut.
-        links:
-          - title: Lernlandkarte Englisch · Adverbien der Art und Weise
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-art-und-weise/
   - type: section
     id: lesen
     title: Amir interviewt Mr Hill
@@ -84,9 +81,6 @@ blocks:
         text: "Mr Hill sagt, dass alle Schüler sehr leise sprechen. Stimmt das?"
         answer: false
         explanation: Manche Schüler sprechen sehr leise, andere sind extrem laut. Das steht in Zeile 8.
-        links:
-          - title: Lernlandkarte Englisch · Gradadverbien
-            url: https://lernapps.net/apps/map/englisch/c/gradadverbien/
       - type: single-choice
         id: gradadverbien-belegen
         text: Welche Zeile zeigt, dass Mr Hill hundert Klassenarbeiten an einem Wochenende zu viel findet?
@@ -101,9 +95,6 @@ blocks:
             correct: false
             info: Hier spricht Mr Hill über das Lernen von Englisch.
         explanation: Zu viel sind die Tests in Zeile 6.
-        links:
-          - title: Lernlandkarte Englisch · Gradadverbien
-            url: https://lernapps.net/apps/map/englisch/c/gradadverbien/
   - type: section
     id: neu
     title: Schau in den Text
@@ -163,9 +154,6 @@ blocks:
           - The soup is very cold.
           - The soup is extremely cold.
         explanation: Auf dem Regler stehen quite, rather, very und extremely in dieser Reihenfolge.
-        links:
-          - title: Lernlandkarte Englisch · Gradadverbien
-            url: https://lernapps.net/apps/map/englisch/c/gradadverbien/
       - type: language-task
         id: gradadverbien-wahl
         languages: { source: de, target: en }

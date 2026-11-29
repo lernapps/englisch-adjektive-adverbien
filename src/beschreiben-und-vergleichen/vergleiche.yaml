@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: as brauchst du bei „so groß wie“, nicht bei „größer als“.
         explanation: Nach der Steigerung steht than.
-        links:
-          - title: Lernlandkarte Englisch · Vergleiche mit than und as … as
-            url: https://lernapps.net/apps/map/englisch/c/vergleiche/
       - type: text
         text: "**Das kannst du danach:** Du vergleichst zwei Dinge auf Englisch und weißt, wann than und wann as … as dran ist."
   - type: section
@@ -125,17 +122,11 @@ blocks:
           - than
           - the rabbit
         explanation: Die Steigerung smaller steht vor than, danach kommt das zweite Ding.
-        links:
-          - title: Lernlandkarte Englisch · Vergleiche mit than und as … as
-            url: https://lernapps.net/apps/map/englisch/c/vergleiche/
       - type: true-false
         id: vergleiche-richtig
         text: "Peter ist neun und Ellie ist elf. Peter sagt: „I am older than Ellie.“ Stimmt der Satz?"
         answer: false
         explanation: older bedeutet „älter“. Peter ist aber jünger als Ellie. Richtig wäre „Ellie is older than Peter.“
-        links:
-          - title: Lernlandkarte Englisch · Vergleiche mit than und as … as
-            url: https://lernapps.net/apps/map/englisch/c/vergleiche/
       - type: language-task
         id: vergleiche-bilden
         languages: { source: de, target: en }

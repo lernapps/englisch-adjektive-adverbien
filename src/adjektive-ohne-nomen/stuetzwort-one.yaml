@@ -28,9 +28,6 @@ blocks:
             correct: false
             info: Nach be hängt er auch, aber vor einem Nomen ebenso.
         explanation: Vor dem Nomen oder nach be.
-        links:
-          - title: Lernlandkarte Englisch · Stellung der Adjektive
-            url: https://lernapps.net/apps/map/englisch/c/adjektive/
   - type: section
     id: lesen
     title: Der Basar-Chat
@@ -84,9 +81,6 @@ blocks:
         text: "Sophie findet die blaue Jacke teurer als die rote. Stimmt das?"
         answer: false
         explanation: Die blaue Jacke ist billiger, sagt Sophie in Zeile 2.
-        links:
-          - title: Lernlandkarte Englisch · Stützwort one
-            url: https://lernapps.net/apps/map/englisch/c/stuetzwort-one/
       - type: single-choice
         id: stuetzwort-one-belegen
         text: Welche Zeile zeigt, dass die neuen Sachen bis Samstag in der Kiste bleiben?
@@ -101,9 +95,6 @@ blocks:
             correct: false
             info: Hier geht es um die roten Taschen, die noch fehlen.
         explanation: Die neuen Sachen bleiben laut Zeile 4 bis Samstag in der Kiste.
-        links:
-          - title: Lernlandkarte Englisch · Stützwort one
-            url: https://lernapps.net/apps/map/englisch/c/stuetzwort-one/
   - type: section
     id: neu
     title: Schau in den Text

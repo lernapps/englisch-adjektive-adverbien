@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: more careful heißt „vorsichtiger“. Gesagt ist aber nur, dass Amir vorsichtig ist.
         explanation: Vor einem Nomen steht das Adjektiv, der blaue Anhänger.
-        links:
-          - title: Lernlandkarte Englisch · Adjektiv oder Adverb
-            url: https://lernapps.net/apps/map/englisch/c/adjektiv-oder-adverb/
       - type: text
         text: "**Das kannst du danach:** Du entscheidest mit einer Frage, ob der blaue oder der orangefarbene Anhänger an die Karte gehört."
   - type: section
@@ -117,9 +114,6 @@ blocks:
         text: "Amir malt vorsichtig. Sophie schreibt: „Amir draws careful.“ Passt der Satz?"
         answer: false
         explanation: draws ist eine Handlung. Dafür braucht das Wort den orangefarbenen Anhänger, also carefully.
-        links:
-          - title: Lernlandkarte Englisch · Adjektiv oder Adverb
-            url: https://lernapps.net/apps/map/englisch/c/adjektiv-oder-adverb/
       - type: language-task
         id: adjektiv-oder-adverb-bilden
         languages: { source: de, target: en }

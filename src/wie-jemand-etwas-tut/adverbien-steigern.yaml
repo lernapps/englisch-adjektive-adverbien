@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: fastest heißt „am schnellsten“. Nach than steht aber die zweite Stufe.
         explanation: Wie bei den Adjektiven steigt ein kurzes Adverb mit -er.
-        links:
-          - title: Lernlandkarte Englisch · Steigerung der Adverbien
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-steigern/
       - type: text
         text: "**Das kannst du danach:** Du steigerst Adverbien und vergleichst damit, wie jemand etwas tut."
   - type: section
@@ -109,9 +106,6 @@ blocks:
             right: more slowly
         explanation: Kurze Adverbien bekommen -er. Adverbien auf -ly bekommen more. well und badly haben eigene Formen.
         hint: Frage dich, ob das Wort kurz ist oder auf -ly endet. Prüfe dann die beiden Sonderformen.
-        links:
-          - title: Lernlandkarte Englisch · Steigerung der Adverbien
-            url: https://lernapps.net/apps/map/englisch/c/adverbien-steigern/
       - type: language-task
         id: adverbien-steigern-wahl
         languages: { source: de, target: en }
